@@ -17,7 +17,7 @@ button{border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:po
 </style>
 </head>
 <body>
-<header><h1>✨ Quote Ku ✨</h1><p>Campur aduk rasa. Bikin semangat, bikin senyum.</p></header>
+<header><h1>✨ Tes Belajar ✨</h1><p>Campur aduk rasa. Bikin semangat, bikin senyum.</p></header>
 <div class="main"><p id="quoteText">Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.</p><span id="quoteCat">MOTIVASI</span></div>
 <div style="text-align:center"><button class="btn-next" onclick="nextQuote()">Quote Lainnya</button> <button class="btn-wa" onclick="shareWA()">Share ke WA</button></div>
 <div class="grid" id="grid"></div>
@@ -25,25 +25,8 @@ button{border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:po
 <script>
 var quotes=[
 ["Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.","MOTIVASI"],
-["Rezeki itu sudah diatur. Tugas kita cuma usaha dan doa.","ISLAMI RINGAN"],
+["Rezeki itu sudah diatur. Tugas kita cuma usaha dan doa.",],
 ["Capek itu wajar. Istirahat boleh, berhenti jangan.","MOTIVASI"],
-["Hari ini mungkin berat, tapi besok bisa jadi lebih ringan. Sabar ya.","ISLAMI RINGAN"],
-["Jangan bandingin hidupmu dengan story orang lain.","HIDUP"],
-["Ketawa dulu, masalahnya pikirin nanti.","LUCU"],
-["Rindu itu berat. Yang lebih berat, rindu tapi gak bisa chat duluan.","GALAU"],
-["Allah tidak akan memberi ujian di luar kemampuan hamba-Nya.","ISLAMI RINGAN"],
-["Mulai aja dulu. Gak harus sempurna, yang penting mulai.","MOTIVASI"],
-["Uang bisa dicari, tapi waktu sama orang yang kita sayang gak bisa diulang.","HIDUP"],
-["Dulu pengen kurus, sekarang pengennya cuma makan enak tanpa mikir timbangan.","LUCU"],
-["Kalau lelah, ingat: kamu sudah sejauh ini, sayang kalau berhenti sekarang.","MOTIVASI"],
-["Bersyukur itu bikin hati tenang.","ISLAMI RINGAN"],
-["Jangan terlalu mikirin omongan orang. Mereka gak bayarin cicilanmu.","LUCU"],
-["Cinta yang tulus itu gak banyak nuntut, tapi banyak mendoakan.","GALAU"],
-["Senyum itu sedekah paling murah, tapi efeknya mahal.","ISLAMI RINGAN"],
-["Gagal itu bukan akhir. Akhir itu kalau kamu berhenti mencoba.","MOTIVASI"],
-["Kadang kita harus hilang dulu, biar tau siapa yang beneran nyariin.","GALAU"],
-["Hidup itu kayak kopi. Pahitnya kerasa, tapi bikin nagih.","HIDUP"],
-["Jangan lupa bahagia hari ini. Besok urusan besok.","MOTIVASI"]
 ];
 var idx=0;
 function show(i){document.getElementById('quoteText').innerText=quotes[i][0];document.getElementById('quoteCat').innerText=quotes[i][1];}
