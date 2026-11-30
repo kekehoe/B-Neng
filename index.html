@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lagi Belajar</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#FFF7ED}
+header{text-align:center;padding:30px 20px}
+.main{background:#fff;border-radius:20px;padding:25px;margin:20px;text-align:center;box-shadow:0 5px 20px rgba(0,0,0,.08)}
+.main p{font-size:22px;font-weight:bold}
+button{border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:pointer}
+.btn-next{background:#111;color:#fff} .btn-wa{background:#25D366;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:20px}
+.card{background:#fff;border-radius:16px;padding:16px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>✨ Quote Ku ✨</h1><p>Campur aduk rasa. Bikin semangat, bikin senyum.</p></header>
+<div class="main"><p id="quoteText">Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.</p><span id="quoteCat">MOTIVASI</span></div>
+<div style="text-align:center"><button class="btn-next" onclick="nextQuote()">Quote Lainnya</button> <button class="btn-wa" onclick="shareWA()">Share ke WA</button></div>
+<div class="grid" id="grid"></div>
+<p style="text-align:center;color:#999;font-size:13px">Dibuat dengan ❤️ - Quote Ku</p>
+<script>
+var quotes=[
+["Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.","MOTIVASI"],
+["Rezeki itu sudah diatur. Tugas kita cuma usaha dan doa."],
+["Capek itu wajar. Istirahat boleh, berhenti jangan.","MOTIVASI"],
+["Jangan bandingin hidupmu dengan story orang lain.","HIDUP"],
+["Mulai aja dulu. Gak harus sempurna, yang penting mulai.","MOTIVASI"],
+["Uang bisa dicari, tapi waktu sama orang yang kita sayang gak bisa diulang.","HIDUP"],
+["Dulu pengen kurus, sekarang pengennya cuma makan enak tanpa mikir timbangan."],
+["Kalau lelah, ingat: kamu sudah sejauh ini, sayang kalau berhenti sekarang.","MOTIVASI"],
+["Jangan terlalu mikirin omongan orang. Mereka gak bayarin cicilanmu.","LUCU"],
+["Cinta yang tulus itu gak banyak nuntut, tapi banyak mendoakan.","GALAU"],
+["Senyum itu sedekah paling murah, tapi efeknya mahal.","],
+["Gagal itu bukan akhir. Akhir itu kalau kamu berhenti mencoba.","MOTIVASI"],
+["Kadang kita harus hilang dulu, biar tau siapa yang beneran nyariin.",],
+["Hidup itu kayak kopi. Pahitnya kerasa, tapi bikin nagih.","HIDUP"],
+];
+var idx=0;
+function show(i){document.getElementById('quoteText').innerText=quotes[i][0];document.getElementById('quoteCat').innerText=quotes[i][1];}
+function nextQuote(){idx=(idx+1)%quotes.length;show(idx);}
+function shareWA(){window.open("https://wa.me/?text="+encodeURIComponent(quotes[idx][0]));}
+var html="";
+for(var i=0;i<quotes.length;i++){html=html+"<div class='card'>"+quotes[i][0]+"<br><b>"+quotes[i][1]+"</b></div>";}
+document.getElementById('grid').innerHTML=html;
+</script>
+</body>
+</html>

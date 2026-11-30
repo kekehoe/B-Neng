@@ -1,2 +1,0 @@
-# B-Neng
-lagi belajar
