@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAS CUCI HELM TIARA</title>
+<style>
+*{box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{margin:0;background:#0f0f0f;color:#fff;padding:14px}
+.header{background:linear-gradient(135deg,#1a1a1a,#2b2110);border:1px solid #d4af37;border-radius:18px;padding:18px;text-align:center}
+.header h1{margin:0;color:#d4af37;letter-spacing:2px;font-size:22px}
+.header p{margin:4px 0 0;color:#ccc;font-size:13px}
+.cards{display:flex;gap:10px;margin:14px 0}
+.card{flex:1;background:#1c1c1c;border:1px solid #333;border-radius:14px;padding:12px;text-align:center}
+.card small{color:#aaa;font-size:11px}
+.card b{font-size:18px;display:block;margin-top:4px}
+.gold{color:#d4af37}.green{color:#2ecc71}.red{color:#ff6b6b}
+.form{background:#1c1c1c;border-radius:16px;padding:14px;border:1px solid #333}
+.form h3{margin:0 0 10px;color:#d4af37}
+label{font-size:12px;color:#bbb}
+input,select{width:100%;padding:11px;margin:5px 0 10px;border-radius:10px;border:1px solid #444;background:#111;color:#fff;font-size:14px}
+button{width:100%;padding:13px;border:none;border-radius:12px;background:#d4af37;color:#000;font-weight:800;font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13px;background:#1c1c1c;border-radius:12px;overflow:hidden}
+th{background:#d4af37;color:#000;padding:10px;text-align:left}
+td{padding:10px;border-bottom:1px solid #333}
+.del{background:#ff4444;color:#fff;border:none;padding:6px 10px;border-radius:8px;width:auto}
+.edit{background:#d4af37;color:#000;border:none;padding:6px 10px;border-radius:8px;width:auto;margin-right:4px}
+.small{font-size:12px;color:#aaa;text-align:center;margin-top:10px}
+.ket{color:#ddd;font-size:12px;display:block;margin-top:2px}
+/* INI DOANG YANG BARU - LAYAR KUNCI */
+#kunci{position:fixed;top:0;left:0;right:0;bottom:0;background:#0f0f0f;z-index:999;display:flex;align-items:center;justify-content:center;padding:20px}
+.kotakKunci{background:#1c1c1c;border:1px solid #d4af37;border-radius:18px;padding:22px;width:100%;max-width:340px;text-align:center}
+.kotakKunci h2{color:#d4af37;margin:0 0 6px}
+</style>
+</head>
+<body>
+<!-- INI DOANG YANG BARU - LAYAR KUNCI -->
+<div id="kunci"><div class="kotakKunci"><h2>✨ CUCI HELM TIARA ✨</h2><p style="color:#ccc;font-size:13px">Masukkan Password Buat Buka Kas</p><input type="password" id="inputPass" placeholder="Password..."><button onclick="cekPass()">BUKA KAS</button><p id="pesanSalah" style="color:#ff6b6b;font-size:13px;display:none">Password salah, coba lagi ya</p></div></div>
+
+<div class="header"><h1>✨ CUCI HELM TIARA ✨</h1><p>Depok • Buku Kas Elegan • Hari Ini</p></div>
+<div class="cards">
+<div class="card"><small>UANG MASUK</small><b class="green" id="masuk">Rp 0</b></div>
+<div class="card"><small>MODAL</small><b class="red" id="modal">Rp 0</b></div>
+<div class="card"><small>UNTUNG BERSIH</small><b class="gold" id="untung">Rp 0</b></div>
+</div>
+<div class="form">
+<h3 id="judulForm">+ Tambah Pelanggan / Modal</h3>
+<label>Tanggal</label><input type="date" id="tgl">
+<label>Nama Pelanggan / Yang Keluarin Uang</label><input type="text" id="nama" placeholder="cth: Budi / Tiara">
+<label>Jenis</label>
+<select id="jenis" onchange="gantiLabel()"><option value="masuk">Pelanggan - Uang Masuk</option><option value="keluar">Modal - Uang Keluar</option></select>
+<label id="labelKet">Keterangan - Cuci Apa / Servis Apa?</label><input type="text" id="ket" placeholder="cth: Cuci Helm Full / Beli Sabun">
+<label>Jumlah (Rp)</label><input type="number" id="jumlah" placeholder="cth: 35000">
+<button id="btnSimpan" onclick="tambah()">SIMPAN & HITUNG OTOMATIS</button>
+</div>
+<table><thead><tr><th>Tanggal</th><th>Nama / Keterangan</th><th>Jumlah</th><th></th></tr></thead><tbody id="list"></tbody></table>
+<p class="small">Data tersimpan otomatis di HP ini • Buatan khusus untuk Tiara</p>
+<script>
+/* INI DOANG YANG BARU - CEK PASSWORD, PASSWORDNYA @Tiara_27*/
+function cekPass(){
+  if(document.getElementById('inputPass').value === '@Tiara_27'){
+    document.getElementById('kunci').style.display='none';
+  } else {
+    document.getElementById('pesanSalah').style.display='block';
+  }
+}
+let data = JSON.parse(localStorage.getItem('tiara_kas')||'[]');
+let editIndex = -1;
+document.getElementById('tgl').valueAsDate = new Date();
+function rp(n){return 'Rp '+n.toLocaleString('id-ID')}
+function gantiLabel(){
+  let j=document.getElementById('jenis').value;
+  if(j=='keluar'){
+    document.getElementById('labelKet').innerText='Keterangan - Uang Keluar Untuk Apa?';
+    document.getElementById('ket').placeholder='cth: Beli Sabun 2 Liter / Bensin / Bayar Listrik / Beli Sikat';
+  } else {
+    document.getElementById('labelKet').innerText='Keterangan - Cuci Apa / Servis Apa?';
+    document.getElementById('ket').placeholder='cth: Cuci Helm Full / Cuci Helm + Jok / Helm 2 Buah';
+  }
+}
+function render(){
+  let m=0,k=0,html='';
+  data.forEach((d,i)=>{
+    if(d.jenis=='masuk') m+=d.jumlah; else k+=d.jumlah;
+    let ketText = d.ket ? d.ket : '-';
+    html+=`<tr><td>${d.tgl}</td><td>${d.nama}<br><small style="color:${d.jenis=='masuk'?'#2ecc71':'#ff6b6b'}">${d.jenis=='masuk'?'Masuk':'Modal'}</small><span class="ket">📝 ${ketText}</span></td><td>${rp(d.jumlah)}</td><td><button class="edit" onclick="editData(${i})">Edit</button><button class="del" onclick="hapus(${i})">x</button></td></tr>`;
+  });
+  document.getElementById('list').innerHTML = html || '<tr><td colspan="4" style="text-align:center;color:#888">Belum ada data hari ini</td></tr>';
+  document.getElementById('masuk').innerText=rp(m);
+  document.getElementById('modal').innerText=rp(k);
+  document.getElementById('untung').innerText=rp(m-k);
+}
+function tambah(){
+  let n=document.getElementById('nama').value, j=parseInt(document.getElementById('jumlah').value);
+  if(!n||!j) return alert('Isi nama & jumlah dulu ya');
+  let obj={tgl:document.getElementById('tgl').value,nama:n,jenis:document.getElementById('jenis').value,ket:document.getElementById('ket').value,jumlah:j};
+  if(editIndex>=0){ data[editIndex]=obj; editIndex=-1; document.getElementById('judulForm').innerText='+ Tambah Pelanggan / Modal'; document.getElementById('btnSimpan').innerText='SIMPAN & HITUNG OTOMATIS'; }
+  else { data.unshift(obj); }
+  localStorage.setItem('tiara_kas',JSON.stringify(data));
+  document.getElementById('nama').value='';document.getElementById('ket').value='';document.getElementById('jumlah').value='';
+  render();
+}
+function editData(i){
+  let d=data[i];
+  document.getElementById('tgl').value=d.tgl;
+  document.getElementById('nama').value=d.nama;
+  document.getElementById('jenis').value=d.jenis;
+  document.getElementById('ket').value=d.ket||'';
+  document.getElementById('jumlah').value=d.jumlah;
+  gantiLabel();
+  editIndex=i;
+  document.getElementById('judulForm').innerText='✏️ Lagi Edit: '+d.nama;
+  document.getElementById('btnSimpan').innerText='UPDATE / SIMPAN PERUBAHAN';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function hapus(i){if(confirm('Hapus ini?')){data.splice(i,1);localStorage.setItem('tiara_kas',JSON.stringify(data));render();}}
+gantiLabel(); render();
+</script>
+</body>
+</html>
