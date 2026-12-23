@@ -1,377 +1,41 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jasa Cuci Helm Depok | Bersih, Wangi, Kinclong 1 Hari Beres</title>
-  <meta name="description" content="Jasa Cuci Helm Depok - Cuci Helm Tiara. Bersih, wangi, kinclong, 1 hari selesai. Half Face Rp 30.000, Full Face Rp 35.000. Chat Admin via WA!">
-  
-  <link rel="canonical" href="https://www.cucihelm.my.id/" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta property="og:image" content="https://www.cucihelm.my.id/banner.jpg"/>
-  <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="google-site-verification" content="KQIFbkamU25WvOx6JjStEO7YlzwvlVEo1GUMRAAXUvg" />
-  <meta name="google-site-verification" content="MXUMPD3Fuf3qpg-5E9BJJxzjm6_GWYgaSkOglzKqxGo" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Cuci Helm Tiara",
-    "description": "Jasa cuci helm di Beji, Depok. Bersih, wangi, 1 hari beres.",
-    "url": "https://www.cucihelm.my.id/",
-    "telephone": "+6282299886972",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Jalan Kabel No 40, Beji",
-      "addressLocality": "Beji",
-      "addressRegion": "Depok",
-      "postalCode": "16421",
-      "addressCountry": "ID"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "08:00",
-      "closes": "19:00"
-    },
-    "priceRange": "Rp30000 - Rp50000"
-  }
-  </script>
-
-  <style>
-    /* PALET WARNA TEMA GELAP MODERN (CHARCOAL & WARM GOLD) */
-    :root {
-      --bg-utama: #121212;
-      --bg-kartu: #1E1E1E;
-      --bg-subkartu: #262626;
-      --bg-header: #0A0A0A;
-      --emas-utama: #E5B84B;
-      --emas-garis: #6E5823;
-      --teks-utama: #EAEAEA;
-      --teks-redup: #B5B5B5;
-      --tombol-wa: #25D366;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
-      margin: 0;
-      background-color: var(--bg-utama);
-      color: var(--teks-utama);
-      line-height: 1.65;
-    }
-
-    /* NAVIGASI ATAS */
-    nav {
-      background-color: var(--bg-header);
-      border-bottom: 1.5px solid var(--emas-garis);
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding: 12px 16px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    nav .logo-link {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 18px;
-      overflow-x: auto;
-      white-space: nowrap;
-    }
-
-    .nav-links a {
-      color: var(--teks-utama);
-      font-size: 15px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    .nav-links a.active,
-    .nav-links a:hover {
-      color: var(--emas-utama);
-    }
-
-    /* KONTEN UTAMA & BANNER */
-    .hero {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 20px 16px 30px;
-    }
-
-    .hero img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16/9;
-      object-fit: cover;
-      display: block;
-      border-radius: 14px;
-      border: 1px solid var(--emas-garis);
-      margin-bottom: 22px;
-    }
-
-    h1 {
-      font-size: 28px;
-      margin: 16px 0 8px;
-      line-height: 1.3;
-      text-align: center;
-      color: var(--emas-utama);
-    }
-
-    p.subtitle {
-      text-align: center;
-      color: var(--teks-redup);
-      margin: 0 0 24px;
-      font-size: 15px;
-    }
-
-    h2 {
-      text-align: center;
-      font-size: 21px;
-      margin: 0 0 16px;
-      color: var(--emas-utama);
-    }
-
-    /* KOTAK / CARD INFORMASI */
-    .box {
-      background-color: var(--bg-kartu);
-      border: 1px solid var(--emas-garis);
-      border-radius: 16px;
-      padding: 22px 18px;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
-      margin-bottom: 22px;
-    }
-
-    .isi {
-      font-size: 15px;
-      line-height: 1.75;
-      color: var(--teks-utama);
-      text-align: left;
-      margin-top: 0;
-    }
-
-    .isi b {
-      color: var(--emas-utama);
-    }
-
-    /* BADGE KEUNGGULAN */
-    .badge {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      background-color: var(--bg-subkartu);
-      border: 1px solid rgba(229, 184, 75, 0.35);
-      border-radius: 12px;
-      padding: 14px;
-      margin: 12px 0;
-      text-align: left;
-    }
-
-    .badge span.icon {
-      font-size: 22px;
-      line-height: 1.2;
-    }
-
-    .badge b {
-      color: var(--emas-utama);
-      font-size: 16px;
-    }
-
-    .badge-desc {
-      font-size: 14px;
-      color: var(--teks-redup);
-      display: block;
-      margin-top: 3px;
-    }
-
-    /* DAFTAR HARGA */
-    .price-list {
-      max-width: 480px;
-      margin: 16px auto;
-      background-color: var(--bg-subkartu);
-      border: 1px solid rgba(229, 184, 75, 0.35);
-      border-radius: 14px;
-      padding: 6px 18px;
-    }
-
-    .price-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 14px 0;
-      border-bottom: 1px dashed rgba(229, 184, 75, 0.3);
-    }
-
-    .price-row:last-child {
-      border-bottom: none;
-    }
-
-    .price-name {
-      font-weight: 600;
-      color: var(--teks-utama);
-      font-size: 16px;
-      text-align: left;
-    }
-
-    .price-val {
-      font-weight: 700;
-      color: var(--emas-utama);
-      font-size: 16px;
-      white-space: nowrap;
-      text-align: right;
-    }
-
-    /* TOMBOL AKSI */
-    .btn {
-      display: block;
-      text-align: center;
-      background-color: var(--tombol-wa);
-      color: #082914;
-      font-weight: 800;
-      text-decoration: none;
-      padding: 15px;
-      border-radius: 999px;
-      margin-top: 18px;
-      font-size: 16px;
-      transition: transform 0.15s, background-color 0.2s;
-    }
-
-    .btn:hover {
-      background-color: #20BD5A;
-      transform: translateY(-1px);
-    }
-
-    .btn2 {
-      display: block;
-      text-align: center;
-      background-color: transparent;
-      color: var(--emas-utama);
-      border: 1.5px solid var(--emas-utama);
-      font-weight: 700;
-      text-decoration: none;
-      padding: 13px;
-      border-radius: 999px;
-      margin-top: 12px;
-      font-size: 15px;
-      transition: background-color 0.2s, color 0.2s;
-    }
-
-    .btn2:hover {
-      background-color: var(--emas-utama);
-      color: #121212;
-    }
-
-    .info {
-      text-align: center;
-      color: var(--teks-redup);
-      font-size: 13.5px;
-      margin-top: 14px;
-      line-height: 1.6;
-    }
-
-    /* KOTAK LOKASI */
-    .map-card {
-      background-color: var(--bg-subkartu);
-      border: 1px solid var(--emas-garis);
-      border-radius: 12px;
-      padding: 22px 14px;
-      text-align: center;
-      margin-top: 12px;
-    }
-
-    .btn-maps {
-      display: inline-block;
-      margin-top: 14px;
-      background-color: var(--emas-utama);
-      color: #121212;
-      padding: 10px 22px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    /* FOOTER */
-    footer {
-      text-align: center;
-      padding: 24px 16px 36px;
-      font-size: 13.5px;
-      color: var(--teks-redup);
-      border-top: 1px solid var(--emas-garis);
-      background-color: var(--bg-header);
-      line-height: 1.8;
-    }
-
-    footer a {
-      color: var(--emas-utama);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    @media (max-width: 640px) {
-      h1 {
-        font-size: 23px;
-      }
-      .box {
-        padding: 18px 14px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B Neng</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#FFF7ED}
+header{text-align:center;padding:30px 20px}
+.main{background:#fff;border-radius:20px;padding:25px;margin:20px;text-align:center;box-shadow:0 5px 20px rgba(0,0,0,.08)}
+.main p{font-size:22px;font-weight:bold}
+button{border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:pointer}
+.btn-next{background:#111;color:#fff} .btn-wa{background:#25D366;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:20px}
+.card{background:#fff;border-radius:16px;padding:16px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-
-  <nav>
-    <a href="index.html" class="logo-link">
-      <img src="logo-tiara.jpg" alt="TIARA" width="40" height="40" style="display:block; border-radius:6px;">
-    </a>
-    <div class="nav-links">
-      <a href="index.html" class="active">Beranda</a>
-      <a href="tentang-kami.html">Tentang Kami</a>
-      <a href="harga.html">Daftar Harga</a>
-    </div>
-  </nav>
-
-  <main>
-    <div class="hero">
-      <img src="banner.jpg" width="800" height="450" alt="Jasa cuci helm depok 1 hari selesai" fetchpriority="high">
-      
-      <h1>Jasa Cuci Helm Depok - Dijamin Lebih Segar Hanya Dalam Sehari</h1>
-      <p class="subtitle">Bersih, Wangi, Kinclong, hanya dalam 1 Hari - Beji, Depok</p>
-
-      <!-- PARAGRAF 1 - KENAPA TIARA -->
-      <div class="box">
-        <h2>Kenapa harus laundry di Sini?</h2>
-        <p class="isi">Helm yang dipakai setiap hari itu menyimpan keringat, debu jalanan, polusi, dan bakteri yang tidak kelihatan. Kalau cuma dilap luarnya, bagian dalamnya tetap bau dan gatal. Di <b>Cuci Helm Tiara, Beji - Depok</b>, kami bongkar busanya, kami cuci sampai ke sela-sela yang paling dalam, lalu kami keringkan sampai benar-benar kering, bukan cuma diangin-anginkan.</p>
-        <p class="isi">Hasilnya? Helm jadi <b>bersih, bebas kuman, wangi, dan kinclong lagi kayak baru</b>. Rambut jadi tidak gatal, kepala jadi tidak pusing karena bau apek, dan membuat lebih nyaman dipakai untuk perjalanan jauh. Sudah ratusan pelanggan dari Beji, Kukusan, Margonda, dan seluruh Depok yang percaya sama kami.</p>
-        
-        <div class="badge">
-          <span class="icon">✅</span>
-          <div>
-            <b>Higienis & Aman</b>
-            <span class="badge-desc">Pakai sabun khusus yang lembut, tidak merusak busa & tidak bikin luntur.</span>
-          </div>
-        </div>
-        <div class="badge">
-          <span class="icon">⚡</span>
-          <div>
-            <b>1 Hari Beres</b>
-            <span class="badge-desc">Antar pagi, sore sudah bisa diambil, tapi kadang tergantung jenis/tipenya juga ya. Cocok buat yang helmnya cuma satu.</span>
-          </div>
-        </div>
-        <div class="badge">
-          <span class="icon">💨</span>
-          <div>
-            <b>Kering Sempurna</b>
+<header><h1>✨ Tes Belajar ✨</h1><p>Lagi Belajar. Lagi semangat, Lagi senyum-senyum sendiri.😁</p></header>
+ <img src="bu-neng.jpg" style="width:100%; border-radius:12px; margin-bottom:15px;">
+<div class="main"><p id="quoteText">Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.</p><span id="quoteCat">MOTIVASI</span></div>
+<div style="text-align:center"><button class="btn-next" onclick="nextQuote()">Quote Lainnya</button> <button class="btn-wa" onclick="shareWA()">Share ke WA</button></div>
+<div class="grid" id="grid"></div>
+<p style="text-align:center;color:#999;font-size:13px">Dibuat dengan ❤️ - B Neng</p>
+<script>
+var quotes=[
+["Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.","MOTIVASI"],
+["Rezeki itu sudah diatur. Tugas kita cuma usaha dan doa.","QUOTE"],
+["Capek itu wajar. Istirahat boleh, berhenti jangan.","MOTIVASI"],
+];
+var idx=0;
+function show(i){document.getElementById('quoteText').innerText=quotes[i][0];document.getElementById('quoteCat').innerText=quotes[i][1];}
+function nextQuote(){idx=(idx+1)%quotes.length;show(idx);}
+function shareWA(){window.open("https://wa.me/?text="+encodeURIComponent(quotes[idx][0]));}
+var html="";
+for(var i=0;i<quotes.length;i++){html=html+"<div class='card'>"+quotes[i][0]+"<br><b>"+quotes[i][1]+"</b></div>";}
+document.getElementById('grid').innerHTML=html;
+</script>
+</body>
+</html>
