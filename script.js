@@ -2,6 +2,7 @@ var quotes=[
 ["Jangan menyerah. Pelan-pelan aja, yang penting jalan terus.","MOTIVASI"],
 ["Rezeki itu sudah diatur. Tugas kita cuma usaha dan doa.","QUOTE"],
 ["Capek itu wajar. Istirahat boleh, berhenti jangan.","MOTIVASI"],
+["Hidup adalah perlombaan tanpa akhir menuju kesempurnaan ❣️","MOTIVASI"],
 ];
 var idx=0;
 function show(i){document.getElementById('quoteText').innerText=quotes[i][0];document.getElementById('quoteCat').innerText=quotes[i][1];}
