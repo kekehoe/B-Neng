@@ -18,3 +18,6 @@ body{margin-left:0}
 }
 .main{color:#5c1a24}
 .grid>*{color:#5c1a24}
+h1{text-align:center}
+body>p{text-align:center}
+.grid *{color:#5c1a24 !important}
