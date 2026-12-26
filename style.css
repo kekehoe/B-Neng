@@ -21,3 +21,4 @@ body{margin-left:0}
 h1{text-align:center}
 body>p{text-align:center}
 .grid *{color:#5c1a24 !important}
+h1,h2,header{text-align:center !important}
