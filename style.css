@@ -7,3 +7,12 @@ button{border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:po
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:20px}
 .card{background:#fff;border-radius:16px;padding:16px}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
+body{background:#5c1a24;color:#f7d9dc;margin-left:170px}
+a{color:#f7d9dc}
+.sidebar{position:fixed;left:0;top:0;width:170px;height:100%;background:#47121b;padding:30px 20px;text-align:left;box-sizing:border-box;z-index:10}
+.sidebar a{display:block;margin:18px 0;text-decoration:none;letter-spacing:2px;font-size:13px;color:#f7d9dc}
+@media(max-width:700px){
+.sidebar{width:100%;height:auto;position:static;text-align:center}
+.sidebar a{display:inline-block;margin:8px}
+body{margin-left:0}
+}
